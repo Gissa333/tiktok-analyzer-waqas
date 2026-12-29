@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عودة تسجيل الدخول — محلّل تيك توك وقاص</title>
+<style>body{font-family:sans-serif;max-width:640px;margin:60px auto;padding:0 20px;line-height:1.9;color:#f5f2ff;background:#14101f;text-align:center}h1{color:#25f4ee}a.btn{display:inline-block;background:#fe2c55;color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:16px}footer{color:#999;margin-top:40px;font-size:14px}</style></head><body>
+<h1>محلّل تيك توك وقاص</h1>
+<p id="msg">اكتملت خطوة التفويض في TikTok. جارٍ إعادتك إلى التطبيق…</p>
+<p><a class="btn" id="back" href="waqasanalyzer://callback">العودة إلى التطبيق</a></p>
+<p>إن لم يفتح التطبيق تلقائيًا اضغط الزر، أو ارجع إليه يدويًا من قائمة التطبيقات.</p>
+<footer>المطوّر: وقاص عباس جاويش · wjaweesh@gmail.com · تيك توك @7_upu · © 2026</footer>
+<script>
+(function(){
+  var q = window.location.search || "";
+  var target = "waqasanalyzer://callback" + q;
+  document.getElementById("back").href = target;
+  if (q.indexOf("error") !== -1) {
+    document.getElementById("msg").textContent = "لم يكتمل التفويض في TikTok بعد؛ قد يكون التطبيق ما زال قيد مراجعة TikTok. ارجع إلى التطبيق وحلّل حسابك باسمه من بياناته العامة حتى توافق TikTok.";
+  }
+  setTimeout(function(){ window.location.href = target; }, 600);
+})();
+</script></body></html>
